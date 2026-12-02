@@ -1,0 +1,19 @@
+[project]
+name = "qrcode-reader"
+version = "0.1.0"
+description = "Real-time QR code reader for macOS cameras and video streams, with iMessage alerts"
+authors = [
+    { name = "felipenwelter" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy<2.3",
+    "opencv-contrib-python>=4.10,<5",
+]
+
+[project.scripts]
+qrcode-reader = "qrcode_reader:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"

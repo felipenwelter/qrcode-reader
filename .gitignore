@@ -1,0 +1,4 @@
+.env
+qr_log.csv
+.venv/
+__pycache__/
